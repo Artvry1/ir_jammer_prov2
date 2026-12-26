@@ -1,0 +1,8 @@
+App(
+    appid="ir_shield",
+    name="IR Shield",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ir_shield_app",
+    requires=["gui"],
+    stack_size=2 * 1024,
+)
